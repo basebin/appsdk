@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/basebin/appsdk/main/.github/assets/thumbnail.png" alt="appsdk" width="100%">
+</p>
+
 # TestApp
 
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)

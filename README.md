@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/basebin/appsdk/main/.github/assets/thumbnail.png" alt="appsdk" width="100%">
+  <img src="https://raw.githubusercontent.com/Coccinella-Labs/appsdk/main/.github/assets/thumbnail.png" alt="appsdk" width="100%">
 </p>
 
 # TestApp

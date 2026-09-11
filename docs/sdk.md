@@ -5,7 +5,7 @@ The TestApp SDK provides reusable utilities for AI interactions, security scanni
 ## Installation
 
 ```sh
-npm install @harpertoken/testapp-sdk
+npm install @coccinella-labs/testapp-sdk
 ```
 
 ## Environment Variables
@@ -24,7 +24,7 @@ Set these in your environment or `.env` file:
 Interacts with Google's Gemini AI.
 
 ```js
-import { askAI } from '@harpertoken/testapp-sdk';
+import { askAI } from '@coccinella-labs/testapp-sdk';
 
 const response = await askAI('Explain quantum computing');
 console.log(response);
@@ -35,7 +35,7 @@ console.log(response);
 Creates a Gemini AI model instance.
 
 ```js
-import { createAIModel } from '@harpertoken/testapp-sdk';
+import { createAIModel } from '@coccinella-labs/testapp-sdk';
 
 const model = createAIModel(process.env.GEMINI_API_KEY);
 const result = await model.generateContent('Hello');
@@ -48,7 +48,7 @@ const result = await model.generateContent('Hello');
 Initializes database tables.
 
 ```js
-import { initDatabase } from '@harpertoken/testapp-sdk';
+import { initDatabase } from '@coccinella-labs/testapp-sdk';
 
 await initDatabase();
 ```
@@ -58,7 +58,7 @@ await initDatabase();
 PostgreSQL connection pool instance.
 
 ```js
-import { pool } from '@harpertoken/testapp-sdk';
+import { pool } from '@coccinella-labs/testapp-sdk';
 
 const result = await pool.query('SELECT * FROM users');
 ```
@@ -70,7 +70,7 @@ const result = await pool.query('SELECT * FROM users');
 Scans GitHub webhook payloads for security issues.
 
 ```js
-import { handleSecurityScan } from '@harpertoken/testapp-sdk';
+import { handleSecurityScan } from '@coccinella-labs/testapp-sdk';
 import { Octokit } from '@octokit/rest';
 
 const octokit = new Octokit({ auth: process.env.GITHUB_TOKEN });
@@ -82,7 +82,7 @@ await handleSecurityScan(octokit, webhookPayload);
 Performs automated code review on pull requests.
 
 ```js
-import { handleCodeReview } from '@harpertoken/testapp-sdk';
+import { handleCodeReview } from '@coccinella-labs/testapp-sdk';
 
 await handleCodeReview(octokit, prPayload);
 ```
@@ -92,7 +92,7 @@ await handleCodeReview(octokit, prPayload);
 Validates commit messages against conventional standards.
 
 ```js
-import { handleCommitCheck } from '@harpertoken/testapp-sdk';
+import { handleCommitCheck } from '@coccinella-labs/testapp-sdk';
 
 await handleCommitCheck(octokit, commitPayload);
 ```
@@ -102,7 +102,7 @@ await handleCommitCheck(octokit, commitPayload);
 Checks documentation in pull requests.
 
 ```js
-import { handleDocsCheck } from '@harpertoken/testapp-sdk';
+import { handleDocsCheck } from '@coccinella-labs/testapp-sdk';
 
 await handleDocsCheck(octokit, prPayload);
 ```
@@ -112,7 +112,7 @@ await handleDocsCheck(octokit, prPayload);
 Manages issue automation.
 
 ```js
-import { handleIssue } from '@harpertoken/testapp-sdk';
+import { handleIssue } from '@coccinella-labs/testapp-sdk';
 
 await handleIssue(octokit, issuePayload);
 ```
@@ -122,7 +122,7 @@ await handleIssue(octokit, issuePayload);
 Handles release automation.
 
 ```js
-import { handleRelease } from '@harpertoken/testapp-sdk';
+import { handleRelease } from '@coccinella-labs/testapp-sdk';
 
 await handleRelease(octokit, releasePayload);
 ```
@@ -132,7 +132,7 @@ await handleRelease(octokit, releasePayload);
 Manages workflow automation.
 
 ```js
-import { handleWorkflow } from '@harpertoken/testapp-sdk';
+import { handleWorkflow } from '@coccinella-labs/testapp-sdk';
 
 await handleWorkflow(octokit, workflowPayload);
 ```

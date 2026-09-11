@@ -1,6 +1,6 @@
 # Publishing the Package
 
-This document outlines the steps to publish the `@harpertoken/testapp-sdk` package to npm.
+This document outlines the steps to publish the `@coccinella-labs/testapp-sdk` package to npm.
 
 ## Automated Publishing (Recommended)
 
@@ -8,7 +8,7 @@ The package is published automatically via GitHub Actions when changes are pushe
 
 ### Prerequisites
 
-- An npm account with access to the `@harpertoken` scope.
+- An npm account with access to the `@coccinella-labs` scope.
 - `NPM_TOKEN` secret configured in GitHub repository settings (see [GitHub docs](https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions)).
 
 ### How It Works
@@ -32,7 +32,7 @@ If automated publishing fails, publish manually:
 
 ### Prerequisites
 
-- An npm account with access to the `@harpertoken` scope.
+- An npm account with access to the `@coccinella-labs` scope.
 - Node.js and npm installed.
 
 ### Steps
@@ -64,7 +64,7 @@ If automated publishing fails, publish manually:
 After publishing, verify the package is live on npm:
 
 ```
-npm view @harpertoken/testapp-sdk
+npm view @coccinella-labs/testapp-sdk
 ```
 
 ## Notes

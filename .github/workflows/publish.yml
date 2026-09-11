@@ -42,7 +42,7 @@ jobs:
         id: check_version
         run: |
           CURRENT_VERSION=$(node -p "require('./package.json').version")
-          PUBLISHED_VERSION=$(npm view @harpertoken/testapp-sdk version 2>/dev/null || echo "not-published")
+          PUBLISHED_VERSION=$(npm view @coccinella-labs/testapp-sdk version 2>/dev/null || echo "not-published")
           if [ "$CURRENT_VERSION" = "$PUBLISHED_VERSION" ]; then
             echo "Version $CURRENT_VERSION already published, skipping publish."
             echo "skip_publish=true" >> $GITHUB_OUTPUT

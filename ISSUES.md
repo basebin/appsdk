@@ -95,7 +95,7 @@ Live: https://ui-lib-fawn.vercel.app
 - Automated backups
 - Comprehensive tests
 - Full API docs
-- Reusable SDK (@harpertoken/testapp-sdk)
+- Reusable SDK (@coccinella-labs/testapp-sdk)
 
 ## Guidelines
 

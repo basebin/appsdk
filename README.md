@@ -17,13 +17,13 @@ This package also serves as an SDK for reusable AI and automation utilities.
 Install via npm:
 
 ```sh
-npm install @harpertoken/testapp-sdk
+npm install @coccinella-labs/testapp-sdk
 ```
 
 Import and use utilities:
 
 ```js
-import { askAI, handleSecurityScan } from '@harpertoken/testapp-sdk';
+import { askAI, handleSecurityScan } from '@coccinella-labs/testapp-sdk';
 
 // AI interaction
 const response = await askAI('Explain quantum computing');
@@ -32,7 +32,7 @@ const response = await askAI('Explain quantum computing');
 await handleSecurityScan(octokit, payload);
 ```
 
-Available modules can be imported directly via subpaths (e.g., `@harpertoken/testapp-sdk/ai`). For a complete list, see the `exports` field in `package.json`. Key modules include:
+Available modules can be imported directly via subpaths (e.g., `@coccinella-labs/testapp-sdk/ai`). For a complete list, see the `exports` field in `package.json`. Key modules include:
 
 - **ai**: Core AI interaction functions.
 - **security-scanner**: Utilities for security scanning.
